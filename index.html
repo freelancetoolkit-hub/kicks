@@ -41,11 +41,13 @@
   .hero img{width:100%; height:66vh; min-height:380px; max-height:560px; object-fit:cover; object-position:50% 35%}
   .hero::after{
     content:""; position:absolute; inset:0;
-    background:linear-gradient(to top, rgba(11,11,13,.97) 6%, rgba(11,11,13,.72) 38%, rgba(11,11,13,.10) 70%, rgba(11,11,13,.35) 100%);
+    background:
+      radial-gradient(120% 68% at 50% 102%, rgba(11,11,13,.97) 0%, rgba(11,11,13,.86) 42%, rgba(11,11,13,0) 100%),
+      linear-gradient(to top, rgba(11,11,13,.98) 0%, rgba(11,11,13,.95) 26%, rgba(11,11,13,.78) 46%, rgba(11,11,13,.40) 68%, rgba(11,11,13,.20) 100%);
   }
   .hero-txt{position:absolute; inset:auto 0 0 0; z-index:2; padding:0 16px 22px; max-width:720px; margin:0 auto}
-  .hero-txt h1{margin:0 0 8px; font-size:clamp(26px,7.4vw,38px); line-height:1.35; font-weight:800}
-  .hero-txt p{margin:0 0 16px; color:#dcd6cc; font-size:15px; max-width:34em}
+  .hero-txt h1{margin:0 0 8px; font-size:clamp(26px,7.4vw,38px); line-height:1.35; font-weight:800; text-shadow:0 2px 14px rgba(0,0,0,.75),0 1px 3px rgba(0,0,0,.6)}
+  .hero-txt p{margin:0 0 16px; color:#e6e1d8; font-size:15px; max-width:34em; text-shadow:0 2px 12px rgba(0,0,0,.7)}
   .btn{
     display:inline-flex; align-items:center; justify-content:center; gap:8px;
     background:linear-gradient(180deg,var(--gold),var(--gold-2)); color:#1a1206;
@@ -199,4 +201,4 @@
 </div>
 
 </body>
-</html>
+    </html>
